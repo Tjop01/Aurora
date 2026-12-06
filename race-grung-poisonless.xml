@@ -3,7 +3,7 @@
 	<info>
 		<name>One Grung Above without poison</name>
 		<update version="0.0.1">
-			<file name="race-grung-poisonless.xml" />
+			<file name="race-grung-poisonless.xml" url="https://tjop01.github.io/Aurora/race-grung-poisonless.xml"/>
 		</update>
 	</info>
 
