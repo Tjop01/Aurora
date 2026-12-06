@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
-		<name>One Grung Above</name>
+		<name>One Grung Above without poison</name>
 		<update version="0.0.9">
-			<file name="one-grung-above.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/extra-life/one-grung-above.xml" />
+			<file name="one-grung-above.xml" />
 		</update>
 	</info>
 
