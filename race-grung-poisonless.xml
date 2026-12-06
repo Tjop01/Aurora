@@ -9,7 +9,7 @@
 
 
 	<!-- Grung -->
-	<element name="Grung Poisonless" type="Race" source="One Grung Above" id="ID_CUSTOM_TJOP_RACE_GRUNG_POISONLESS">
+	<element name="Grung Poisonless" type="Race" source="Custom" id="ID_CUSTOM_TJOP_RACE_GRUNG_POISONLESS">
 		<description>
 			<p>Grungs are aggressive froglike humanoids found in rain forests and tropical jungles. They are fiercely territorial and see themselves as superior to most other creatures.</p>
 			<h4>TREE-DWELLING AMPHIBIANS</h4>
