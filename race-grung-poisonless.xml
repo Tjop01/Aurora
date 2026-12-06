@@ -50,7 +50,7 @@
 			<grant type="Racial Trait" id="ID_CUSTOM_TJOP_RACIAL_TRAIT_GRUNG_STANDING_LEAP" />
 		</rules>
 	</element>
-	<element name="Arboreal Alertness" type="Racial Trait" source="One Grung Above" id="ID_CUSTOM_TJOP_RACIAL_TRAIT_GRUNG_ARBOREAL_ALERTNESS">
+	<element name="Arboreal Alertness" type="Racial Trait" source="Custom" id="ID_CUSTOM_TJOP_RACIAL_TRAIT_GRUNG_ARBOREAL_ALERTNESS">
 		<description>
 			<p>You have proficiency in the Perception skill.</p>
 		</description>
@@ -62,7 +62,7 @@
 			<select type="Proficiency" name="Customized Skill Proficiency, Arboreal Alertness" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
 		</rules>
 	</element>
-	<element name="Amphibious" type="Racial Trait" source="One Grung Above" id="ID_CUSTOM_TJOP_RACIAL_TRAIT_GRUNG_AMPHIBIOUS">
+	<element name="Amphibious" type="Racial Trait" source="Custom" id="ID_CUSTOM_TJOP_RACIAL_TRAIT_GRUNG_AMPHIBIOUS">
 		<description>
 			<p>You can breathe air and water.</p>
 		</description>
@@ -70,7 +70,7 @@
 			<description>You can breathe air and water.</description>
 		</sheet>
 	</element>
-	<element name="Poison Immunity" type="Racial Trait" source="One Grung Above" id="ID_CUSTOM_TJOP_RACIAL_TRAIT_GRUNG_POISON_IMMUNITY">
+	<element name="Poison Immunity" type="Racial Trait" source="Custom" id="ID_CUSTOM_TJOP_RACIAL_TRAIT_GRUNG_POISON_IMMUNITY">
 		<description>
 			<p>You’re immune to poison damage and the poisoned condition.</p>
 		</description>
@@ -81,7 +81,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
 		</rules>
 	</element>
-	<element name="Standing Leap" type="Racial Trait" source="One Grung Above" id="ID_CUSTOM_TJOP_RACIAL_TRAIT_GRUNG_STANDING_LEAP">
+	<element name="Standing Leap" type="Racial Trait" source="Custom" id="ID_CUSTOM_TJOP_RACIAL_TRAIT_GRUNG_STANDING_LEAP">
 		<description>
 			<p>Your long jump is up to 25 feet and your high jump is up to 15 feet, with or without a running start.</p>
 		</description>
@@ -91,7 +91,7 @@
 	</element>
 	
 	<!-- Grung Language -->
-	<element name="Grung" type="Language" source="One Grung Above" id="ID_OGA_LANGUAGE_GRUNG">
+	<element name="Grung" type="Language" source="Custom" id="ID_OGA_LANGUAGE_GRUNG">
 		<supports>Exotic,Grung Language</supports>
 		<description>
 			<p>Typically spoken by Grung.</p>
@@ -104,7 +104,7 @@
 	</element>
 
 	<!-- Instrument & Proficiency -->
-	<element name="Whistle-Stick" type="Item" source="One Grung Above" id="ID_CUSTOM_TJOP_ITEM_WHISTLE_STICK">
+	<element name="Whistle-Stick" type="Item" source="Custom" id="ID_CUSTOM_TJOP_ITEM_WHISTLE_STICK">
 		<supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
 		<description>
 			<p>This is a hollow tube with holes cut throughout, much like a flute. You can play music with it for entertainment, but the grung also swing it about by a sturdy cord (attached) to create a sound recognizable by other grung, so they know each other’s approximate location.</p>
@@ -119,7 +119,7 @@
 			<set name="proficiency">ID_CUSTOM_TJOP_PROFICIENCY_TOOL_PROFICIENCY_WHISTLE_STICK</set>
 		</setters>
 	</element>
-	<element name="Tool Proficiency (Whistle-Stick)" type="Proficiency" source="One Grung Above" id="ID_CUSTOM_TJOP_PROFICIENCY_TOOL_PROFICIENCY_WHISTLE_STICK">
+	<element name="Tool Proficiency (Whistle-Stick)" type="Proficiency" source="Custom" id="ID_CUSTOM_TJOP_PROFICIENCY_TOOL_PROFICIENCY_WHISTLE_STICK">
 		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
 		<description>
 			<p>This is a hollow tube with holes cut throughout, much like a flute. You can play music with it for entertainment, but the grung also swing it about by a sturdy cord (attached) to create a sound recognizable by other grung, so they know each other’s approximate location.</p>
