@@ -2,8 +2,8 @@
 <elements>
 	<info>
 		<name>One Grung Above without poison</name>
-		<update version="0.0.9">
-			<file name="one-grung-above.xml" />
+		<update version="0.0.1">
+			<file name="grung-poisonless.xml" />
 		</update>
 	</info>
 
