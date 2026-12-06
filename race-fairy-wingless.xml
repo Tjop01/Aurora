@@ -3,7 +3,7 @@
 	<info>
 		<name>Fairy from Monsters of the Multiverse</name>
 		<update version="0.0.2">
-			<file name="race-fairy-wingless.xml" url="" />
+			<file name="race-fairy-wingless.xml" url="https://tjop01.github.io/Aurora/race-fairy-wingless.xml" />
 		</update>
 	</info>
 	<element name="Fairy Wingless" type="Race" source="Custom" id="ID_CUSTOM_TJOP_RACE_FAIRY">
